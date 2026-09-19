@@ -1,18 +1,33 @@
 # Kanban ja automaatika
 
+[Tööde tahvel](https://github.com/orgs/parnu-digiloovtoo/projects/1/views/1) · [Ülesanded](https://github.com/parnu-digiloovtoo/silt/issues)
+
 ## Veerud
-Ideed / Tegemata / Töös / Ülevaatamisel / Valmis
 
-Igal ülesandel on vastutaja ja valmisoleku tingimused. Ühel õpilasel on korraga üks põhiülesanne. Takistuse korral lisage ülesandele kommentaar.
+Ideed → Tegemata → Töös → Ülevaatamisel → Valmis
 
-## Kavandatud automaatika
-- Uus issue või pull request lisandub tahvlile.
-- Lisatud töö algolek on „Tegemata”.
-- Suletud issue liigub „Valmis” veergu.
-- Ühendatud pull request liigub „Valmis” veergu.
+- **Ideed:** võimalikud lisatööd ja täpsustamist vajavad mõtted.
+- **Tegemata:** kokkulepitud ülesanded koos valmimistingimustega.
+- **Töös:** aktiivne töö; korraga kuni kolm põhiülesannet, üks iga õpilase kohta.
+- **Ülevaatamisel:** kaaslane kontrollib tulemust.
+- **Valmis:** kontrollitud ja lõpetatud töö.
 
-„Töös” ja „Ülevaatamisel” määrab õpilane ise. Automaatset arhiveerimist ei kasutata. PR-i kirjelduses `Closes #number` seob muudatuse ülesandega. Ühendamata suletud PR ei tõesta, et ülesanne on valmis.
+Igal ülesandel määrake vastutaja ning leppige kokku tähtaeg. Takistuse korral lisage kommentaar. A01–A20 on loodud ülesannetena #1–#20.
 
-Automaatika tegelik seadistus ja kontrollitulemused lisatakse pärast tahvli valmimist.
+## Seadistatud automaatika
 
-[GitHubi juhend](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations)
+- Repo silt uus või uuendatud avatud issue või pull request lisandub tahvlile (filter `is:open`).
+- Lisatud töö saab staatuse **Tegemata**.
+- Ülesandega seotud pull request viib ülesande staatusesse **Töös**.
+- Suletud issue või pull request liigub **Valmis** veergu. Ühendamata suletud PR ei tähenda, et sellega seotud ülesanne on tehtud.
+- Ühendatud pull request liigub **Valmis** veergu.
+- Issue viimine **Valmis** veergu sulgeb selle automaatselt.
+- Projektis oleva töö alamülesanded lisatakse samuti projekti.
+
+Töö alustamisel määrab õpilane staatuse Töös. Ülevaatamisel määratakse käsitsi. PR-i kirjelduses `Closes #number` seob muudatuse ülesandega; põhiharusse ühendamisel sulgeb GitHub seotud ülesande. Sulgege või viige töö Valmis veergu alles pärast kaaslase kontrolli.
+
+## Kontroll
+
+19.09.2026: [kontrollülesanne #21](https://github.com/parnu-digiloovtoo/silt/issues/21) lisandus automaatselt veergu Tegemata ning sulgemisel liikus automaatselt veergu Valmis. PR-reeglid on seadistatud; eraldi katse-PR-i ei loodud.
+
+[GitHubi automaatika juhend](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations)
