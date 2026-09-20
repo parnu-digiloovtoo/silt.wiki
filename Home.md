@@ -2,10 +2,6 @@
 
 Tunniplaani järgi uueneva digitaalse uksesildi prototüüp Pärnu Hariduskeskuse ühele IT-õppeklassile. Töö teevad kolm 8. klassi õpilast.
 
-## Väikesed tööülesanded
-
-20 tööpaketti on jaotatud 81 alamülesandeks. Alustage juhendist [[Väikesed töösammud|Vaikesed-toosammud]] ning valige korraga üks väike töö õpilase kohta.
-
 ## Sisukord
 
 - [[Projekti kirjeldus|Projekti-kirjeldus]]
