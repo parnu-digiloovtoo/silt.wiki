@@ -13,6 +13,7 @@ Tunniplaani järgi uueneva digitaalse uksesildi prototüüp Pärnu Hariduskeskus
 - [[Kanban ja automaatika|Kanban]]
 - [[Tööpäevik|Toopaevik]]
 - [[Esitlemine|Esitlemine]]
+- [[Õpilase abileht|Opilase-abileht]]
 
 [Repositoorium](https://github.com/parnu-digiloovtoo/silt) · [Ülesanded](https://github.com/parnu-digiloovtoo/silt/issues)
 
