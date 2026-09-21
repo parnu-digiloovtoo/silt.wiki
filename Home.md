@@ -4,8 +4,8 @@ Tunniplaani järgi uueneva digitaalse uksesildi prototüüp Pärnu Hariduskeskus
 
 ## Sisukord
 
-- [[Projekti kirjeldus|Projekti-kirjeldus]]
-- [[Eesmärgid ja nõuded|Eesmargid-ja-nouded]]
+- [[Projekti kirjeldus|Projekti‐kirjeldus]]
+- [[Eesmärgid ja nõuded|Eesmargid‐ja‐nouded]]
 - [[Tööplaan ja ajakava|Tooplaan]]
 - [[Meeskonna töökorraldus|Meeskond]]
 - [[Kasutajauuring|Kasutajauuring]]
